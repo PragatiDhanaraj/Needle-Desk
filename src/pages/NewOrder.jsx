@@ -24,12 +24,12 @@ export default function NewOrder() {
   const setMeasure = (field, value) =>
     setForm((f) => ({ ...f, measurements: { ...f.measurements, [field]: value } }));
 
-  const handleSubmit = () => {
+  const handleSubmit = async () => {
     if (!form.customerName || !form.phone || !form.dueDate || !form.totalPrice) {
       showToast("Please fill all required fields");
       return;
     }
-    const order = addOrder({
+    const order = await addOrder({
       ...form,
       totalPrice: Number(form.totalPrice),
       advancePaid: Number(form.advancePaid) || 0,
