@@ -34,6 +34,10 @@ export default function NewOrder() {
       totalPrice: Number(form.totalPrice),
       advancePaid: Number(form.advancePaid) || 0,
     });
+    if (!order) {
+      showToast("Error saving order. Please try again.");
+      return;
+    }
     setNewOrder(order);
     setSubmitted(true);
     showToast("Order saved successfully! ✓");
