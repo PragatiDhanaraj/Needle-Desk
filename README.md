@@ -1,65 +1,137 @@
-# Needle desk — Tailor Order Manager
-Build-to-Learn Summer Internship 2026 | BCA 2nd Year
+# 🧵 NeedleDesk — Tailor Order Manager
 
-## Problem Statement
-Local tailoring shops manage all orders verbally or in rough notebooks.
-This causes missed due dates, lost measurements, payment confusion, and no bills given to customers.
+> A web-based order management system built for local tailoring shops to digitize their entire workflow.
 
-StitchTrack is a web app that digitizes the entire order management process for small tailoring shops.
+**Live Demo:** https://pragatidhanaraj.github.io/Needledesk/  
+**Built by:** Pragati Dhanaraj | BCA 2nd Year  
+**Program:** Build-to-Learn Summer Internship 2026 | FACE Prep Campus
 
-## Features
-1. New Order Entry — Customer details, measurements, price, advance, due date
-2. Auto-generated Bill — Printable PDF bill with order ID, measurements, balance due
-3. Dashboard — Live view of due today, overdue, and upcoming orders
-4. WhatsApp Reminder — One-click pre-filled message to customer
-5. Payment Tracker — Track pending balances and completed payments
+---
 
-## Tech Stack
-- Frontend: React + Vite
-- Routing: React Router DOM
-- PDF Generation: jsPDF
-- Storage: localStorage (replace with Firebase for production)
-- Hosting: Vercel / Firebase Hosting (free)
+## 📌 Problem Statement
 
-## How to Run Locally
+Local tailoring shops in Karur manage all orders verbally or in rough notebooks. This causes:
+- Missed due dates → customers arrive before order is ready
+- Lost measurement records → customers have to re-measure
+- Payment confusion → no record of who paid advance or owes balance
+- No bill given to customer → disputes and loss of trust
 
-### Prerequisites
-- Node.js (v18 or above)
-- npm
+---
 
-### Steps
-1. npm install
-2. npm run dev
-3. Open http://localhost:5173
+## ✅ Solution
 
-## How to Connect Firebase (Week 3 upgrade)
-1. Go to https://firebase.google.com and create a project
-2. Add a Web app and copy the config
-3. Open src/firebase.js
-4. Uncomment the Firebase code and paste your config
-5. Enable Firestore Database in Firebase console
-6. Replace localDB calls in src/context/OrderContext.jsx with Firestore calls
+NeedleDesk is a web app that digitizes the entire order management process for small tailoring shops. The tailor enters each order in 2 minutes and the app handles everything else.
 
-## Project Structure
+---
+
+## ✨ Features
+
+1. **New Order Entry** — Customer details, measurements, price, advance, due date
+2. **Auto-generated PDF Bill** — Professional bill with order ID, measurements, balance due
+3. **Dashboard** — Live view of due today, overdue, upcoming and completed orders
+4. **WhatsApp Reminder** — One-click pre-filled message with PDF bill to customer
+5. **Payment Tracker** — Track pending balances and completed payments
+6. **🤖 AI Price Estimator** — Suggests market price based on garment type and measurements (Karur 2026 rates)
+
+---
+
+## 🛠 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React + Vite | Frontend framework |
+| React Router DOM | Page navigation |
+| Firebase Firestore | Cloud database backend |
+| jsPDF | PDF bill generation |
+| CSS Variables | Custom design system |
+
+---
+
+## 🤖 AI Feature
+
+NeedleDesk includes an AI-based price estimation engine that:
+- Analyses garment type (Blouse, Churidar, Lehenga etc.)
+- Considers measurement complexity (number of measurements entered)
+- Suggests a price range based on current Karur 2026 market rates
+- Provides tips on design additions that affect pricing
+
+---
+
+## 📊 Impact
+
+| Before NeedleDesk | After NeedleDesk |
+|---|---|
+| Orders managed verbally | All orders saved digitally |
+| No bills given | Professional PDF bill for every order |
+| Missed due dates | Dashboard alerts for due today and overdue |
+| Payment confusion | Clear pending balance tracker |
+| No customer follow-up | One-click WhatsApp reminder |
+
+---
+
+## 🚀 How to Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/PragatiDhanaraj/Needledesk.git
+
+# Go into the project folder
+cd Needledesk
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Open in browser
+http://localhost:5173
+```
+
+---
+
+## 🔥 Firebase Setup
+
+1. Go to https://firebase.google.com
+2. Create a project named `needledesk`
+3. Add a Web app and copy the config
+4. Open `src/firebase.js` and replace the config
+5. Enable Firestore Database in test mode
+
+---
+
+## 🤖 AI Tools Used
+
+| Tool | How it was used |
+|---|---|
+| Claude (Anthropic) | Code structure suggestions, component logic, PDF layout design |
+| AI Price Estimator (built-in) | Custom rule-based engine for garment price suggestions based on Karur market rates |
+
+All code was reviewed, understood, and customized by the student.
+
+---
+
+## 📁 Project Structure
+
+```
 src/
   components/
-    Sidebar.jsx       - Navigation sidebar
-    OrderCard.jsx     - Reusable order card with actions
-    Toast.jsx         - Notification system
+    Sidebar.jsx        — Navigation sidebar
+    OrderCard.jsx      — Reusable order card with actions
+    Toast.jsx          — Notification system
   context/
-    OrderContext.jsx  - Global state management
+    OrderContext.jsx   — Firebase data management
   pages/
-    Dashboard.jsx     - Main dashboard with stats
-    NewOrder.jsx      - Order entry form + bill preview
-    Orders.jsx        - All orders with search and filter
-    Payments.jsx      - Payment tracker
-    BillPreview.jsx   - Bill viewer and PDF download
+    Dashboard.jsx      — Main dashboard with stats
+    NewOrder.jsx       — Order entry form + bill preview
+    Orders.jsx         — All orders with search and filter
+    Payments.jsx       — Payment tracker
+    BillPreview.jsx    — Bill viewer and PDF download
   utils/
-    pdfGenerator.js   - jsPDF bill generation
-  firebase.js         - Firebase config (connect here)
+    pdfGenerator.js    — jsPDF bill generation
+  firebase.js          — Firebase configuration
+```
 
-## AI Tools Used
-- Claude (Anthropic) — Used for code structure suggestions, component logic, PDF layout
-- All code reviewed, understood, and customized by the student
+---
 
-StitchTrack | FACE Prep Campus | Build-to-Learn 2026
+*NeedleDesk | FACE Prep Campus | Build-to-Learn Summer Internship 2026*
