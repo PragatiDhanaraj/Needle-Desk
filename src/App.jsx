@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter as BrowserRouter, Routes, Route } from "react-router-dom";
 import { OrderProvider } from "./context/OrderContext";
 import { ToastProvider } from "./components/Toast";
 import Sidebar from "./components/Sidebar";
