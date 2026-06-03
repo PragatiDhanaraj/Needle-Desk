@@ -150,5 +150,5 @@ export function generateBillPDF(order) {
   doc.setFontSize(8);
   doc.text("Thank you for choosing Pragati Tailoring. Please bring this bill when collecting your order.", W / 2, doc.internal.pageSize.getHeight() - 7, { align: "center" });
 
-  doc.save(`StitchTrack_Bill_${order.id}_${order.customerName.replace(" ", "_")}.pdf`);
+  doc.save(`Needledesk_Bill_${order.id}_${order.customerName.replace(" ", "_")}.pdf`);
 }
